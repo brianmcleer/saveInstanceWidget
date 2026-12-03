@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "既に存在するインスタンス",
         replaceConfirm: "\"という名前のインスタンス{name}既に存在する。 インポートしたものと交換しますか?",
-        replace: "置換",
+        replace: "リプレース",
         keepExisting: "既存の",
         cancel: "キャンセル",
         confirm: "確認",

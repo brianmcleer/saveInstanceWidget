@@ -19,7 +19,7 @@ System.register([], function (e) {
         defaultInstanceHint: "Kurtarılan bir örneğin tam adını yazın veya boş bırakın.",
         defaultInstanceNone: "Hiçbiri",
         help: "Yardım",
-        showHelpGuide: "Show help guide",
+        showHelpGuide: "Yardım kılavuzunu göster",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster"
       })
     }

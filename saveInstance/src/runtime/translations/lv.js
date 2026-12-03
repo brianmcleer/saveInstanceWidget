@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Instance jau eksistē",
         replaceConfirm: "Piemēram, ”{name}” Jau pastāv. Aizvietot to ar importēto?",
-        replace: "Aizstāt",
+        replace: "Aizvietot",
         keepExisting: "Saglabāt esošo",
         cancel: "Atcelt",
         confirm: "Apstiprināt",

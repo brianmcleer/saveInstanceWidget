@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Instance zaten var",
         replaceConfirm: "Bir örnek \"{name}\" zaten var. Bunu ithal edilenle değiştirin mi?",
-        replace: "Değiştir",
+        replace: "Değişimi Değiştirin",
         keepExisting: "Mevcut tutmak",
         cancel: "İptal",
         confirm: "Onayla",

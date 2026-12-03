@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Instansen eksisterer allerede",
         replaceConfirm: "Et eksempel som heter \\\"{name}\\\" allerede eksisterer. Er det den importerte?",
-        replace: "Erstatt",
+        replace: "Bytt ut",
         keepExisting: "Hold eksisterende",
         cancel: "Avbryt",
         confirm: "Bekreft",

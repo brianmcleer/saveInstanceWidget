@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Stopnja že obstaja",
         replaceConfirm: "Primer z imenom »{name}« že obstaja. Zamenjaš z uvoženim?",
-        replace: "Zamenjaj",
+        replace: "Nadomesti",
         keepExisting: "Obdrži obstoječo",
         cancel: "Prekliči",
         confirm: "Potrdi",

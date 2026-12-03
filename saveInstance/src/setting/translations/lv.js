@@ -17,7 +17,7 @@ System.register([], function (e) {
         maxInstancesHint: "Iestatīt uz 0 bez ierobežojuma.",
         defaultInstance: "Ielādēt šo instanci pie palaišanas",
         defaultInstanceHint: "Ievadiet precīzu saglabātās instances nosaukumu vai atstājiet tukšu.",
-        defaultInstanceNone: "Neviens",
+        defaultInstanceNone: "Nav",
         help: "Palīdzība",
         showHelpGuide: "Rādīt palīdzības ceļvedi",
         showTheQuestionMarkButtonThat: "Rādīt jautājumu zīmes pogu, kas atver logdaļu palīdzības rokasgrāmatu"

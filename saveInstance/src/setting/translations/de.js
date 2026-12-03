@@ -17,9 +17,9 @@ System.register([], function (e) {
         maxInstancesHint: "Setzen Sie auf 0 für No Limit.",
         defaultInstance: "Laden Sie diese Instanz beim Start",
         defaultInstanceHint: "Geben Sie den genauen Namen einer gespeicherten Instanz ein oder lassen Sie leer.",
-        defaultInstanceNone: "Keine",
+        defaultInstanceNone: "Kein",
         help: "Hilfe",
-        showHelpGuide: "Show Help Guide",
+        showHelpGuide: "Hilfeanweisungen anzeigen",
         showTheQuestionMarkButtonThat: "Zeigen Sie die Fragezeichentaste an, die das Widget-Hilfehandbuch öffnet"
       })
     }

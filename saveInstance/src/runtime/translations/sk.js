@@ -20,7 +20,7 @@ System.register([], function (e) {
         sortOldest: "Najstarší prvý",
         noMatches: "Žiadne prípady sa nezhodujú{query}- Áno.",
         tableCaption: "Uložené mapové inštancie a akcie dostupné pre každého.",
-        colName: "Názov",
+        colName: "Meno",
         colSaved: "Uložené",
         colActions: "Akcie",
         showLegend: "Zobraziť, čo každá akcia robí",

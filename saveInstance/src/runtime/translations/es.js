@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Ya existe",
         replaceConfirm: "Una instancia llamada{name}” ya existe. ¿Reemplazarlo con el importado?",
-        replace: "Reemplazar",
+        replace: "Sustitución",
         keepExisting: "Mantener las existentes",
         cancel: "Cancelar",
         confirm: "Confirmar",

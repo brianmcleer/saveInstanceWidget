@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Tribunalul există deja",
         replaceConfirm: "O instanţă numită{name}Există deja. O înlocuieşti cu cea importată?",
-        replace: "Înlocuire",
+        replace: "Înlocuiește",
         keepExisting: "Păstrați existente",
         cancel: "Anulare",
         confirm: "Confirmare",

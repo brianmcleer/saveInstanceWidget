@@ -17,7 +17,7 @@ System.register([], function (e) {
         maxInstancesHint: "Podesite na 0 bez limita.",
         defaultInstance: "Učitaj ovu instancu prilikom pokretanja",
         defaultInstanceHint: "Ukucaj taèno ime saèuvane instance, ili ostavi prazno.",
-        defaultInstanceNone: "Nijedan",
+        defaultInstanceNone: "Ništa",
         help: "Pomoć",
         showHelpGuide: "Pokaži vodič za pomoć",
         showTheQuestionMarkButtonThat: "Prikaži dugme sa znakom pitanja koje otvara vodič za pomoć grafičkom elementu"

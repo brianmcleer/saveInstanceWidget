@@ -141,14 +141,14 @@
       },
       "locales": {
         "ar": {
-          "file": "17fdd72e3905",
+          "file": "98b845af5c30",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -347,6 +347,11 @@
               "t": "حالة تدعى \"{name}\" موجود بالفعل. أستبدله بالمستورد؟",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "يستعاض عن عبارة:",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "حافظ على القائمة",
@@ -703,12 +708,12 @@
         "bg": {
           "file": "9c8b6ac8e3c6",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -907,6 +912,11 @@
               "t": "Инстанция наречена{name}Вече съществува. Да я заменим с вносната?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Замяна",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Запазване на съществуващите",
@@ -1263,12 +1273,12 @@
         "bs": {
           "file": "d885f464fdba",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 106,
+            "machine": 107,
             "stale": 0,
             "missing": 4
           },
@@ -1462,6 +1472,11 @@
               "t": "Primjer pod imenom \\\"{name}\\\" već postoji. Zamijeniti ga uvoznim?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Zamijeni",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Zadrži postojeće",
@@ -1808,12 +1823,12 @@
         "ca": {
           "file": "14dc8b942592",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -2012,6 +2027,11 @@
               "t": "Una instància anomenada aavso{name}L'Ishn ja existeix. Voleu substituir- lo amb l' importat?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Substitueix",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Mantén existent",
@@ -2366,14 +2386,14 @@
           }
         },
         "cs": {
-          "file": "0bfd21168270",
+          "file": "fd538e02e379",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -2572,6 +2592,11 @@
               "t": "Případy s názvem \"{name}\"už existuje. Nahradit ho importovaným?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Nahradit",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Udržovat stávající",
@@ -2928,12 +2953,12 @@
         "da": {
           "file": "a8f151cdd666",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -3132,6 +3157,11 @@
               "t": "Et tilfælde ved navn \"{name}\"findes allerede. Erstatte den med den importerede?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Erstat",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Hold eksisterende",
@@ -3488,12 +3518,12 @@
         "de": {
           "file": "f16a7d667c79",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 110,
+            "machine": 111,
             "stale": 0,
             "missing": 1
           },
@@ -3697,6 +3727,11 @@
               "t": "Eine Instanz namens „{name}„Es existiert bereits. Ersetzen Sie es mit dem importierten?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Ersetzen",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Bestehend halten",
@@ -4053,12 +4088,12 @@
         "el": {
           "file": "4900b21c7893",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -4257,6 +4292,11 @@
               "t": "Μια περίπτωση που ονομάζεται «{name}» υπάρχει ήδη. Να το αντικαταστήσουμε με το εισαγόμενο;",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Αντικατάσταση",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Διατήρηση υπάρχουσας",
@@ -4611,14 +4651,14 @@
           }
         },
         "es": {
-          "file": "b277af3df68f",
+          "file": "f23f079cda23",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -4817,6 +4857,11 @@
               "t": "Una instancia llamada{name}” ya existe. ¿Reemplazarlo con el importado?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Sustitución",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Mantener las existentes",
@@ -5174,11 +5219,11 @@
           "file": "a04329e6e34d",
           "counts": {
             "esri": 20,
-            "esri-check": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -5377,6 +5422,11 @@
               "t": "Näide nimega „{name}\"on juba olemas.\" Asenda see imporditud omaga?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Asenda",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Säilitada",
@@ -5733,12 +5783,12 @@
         "fi": {
           "file": "3440407345cb",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -5937,6 +5987,11 @@
               "t": "Instanssi nimeltään{name}Se on jo olemassa. Korvaatko sen tuodulla?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Korvaa",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Säilytä olemassa",
@@ -6293,12 +6348,12 @@
         "fr": {
           "file": "8df01b265266",
           "counts": {
-            "esri": 20,
+            "esri": 19,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 111,
+            "machine": 112,
             "stale": 0,
             "missing": 1
           },
@@ -6507,6 +6562,11 @@
               "t": "Une instance nommée \"{name}Il existe déjà. Le remplacer par celui importé ?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Remplacer",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Garder en place",
@@ -6861,14 +6921,14 @@
           }
         },
         "he": {
-          "file": "93481919ad09",
+          "file": "9f0a2a0308d6",
           "counts": {
             "esri": 20,
-            "esri-check": 2,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -7067,6 +7127,11 @@
               "t": "דוגמא בשם \"{name}\"כבר קיים. להחליף אותו עם אחד מיובא?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Replace",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "תמשיך להתקיים",
@@ -7423,12 +7488,12 @@
         "hr": {
           "file": "bf8e0acd8a99",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -7627,6 +7692,11 @@
               "t": "Instanca pod nazivom “{name}” već postoji. Zamijeniti je uvoznom?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Zamijeni",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Zadrži postojeće",
@@ -7983,12 +8053,12 @@
         "hu": {
           "file": "4423b244dca5",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -8187,6 +8257,11 @@
               "t": "Egy példány neve \"{name}\"már létezik. Kicserélni az importálóval?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Csere",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Fenntartás",
@@ -8543,12 +8618,12 @@
         "id": {
           "file": "18c761ebffa0",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -8747,6 +8822,11 @@
               "t": "Sebuah contoh bernama \"{name}\"sudah ada. Ganti dengan yang diimpor?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Ganti",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Tetap ada",
@@ -9101,14 +9181,14 @@
           }
         },
         "it": {
-          "file": "99948a1714a7",
+          "file": "8ea222b483c6",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -9307,6 +9387,11 @@
               "t": "Un’istanza chiamata “{name}“ già esiste. Sostituiscilo con quello importato?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Sostituire",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Tenere presente",
@@ -9661,14 +9746,14 @@
           }
         },
         "ja": {
-          "file": "be5da292c45c",
+          "file": "25fa185909f2",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -9867,6 +9952,11 @@
               "t": "\"という名前のインスタンス{name}既に存在する。 インポートしたものと交換しますか?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "リプレース",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "既存の",
@@ -10221,14 +10311,14 @@
           }
         },
         "ko": {
-          "file": "c1148d1f2128",
+          "file": "8ae9ea52501d",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -10427,6 +10517,11 @@
               "t": "\"라는 인스턴스{name}” 이미 존재합니다. 수입한 것으로 그것을 대체하십시오?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "기타 제품",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "자주 묻는 질문",
@@ -10783,12 +10878,12 @@
         "lt": {
           "file": "ae461e35f95e",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -10987,6 +11082,11 @@
               "t": "Name{name}\"jau egzistuoja. Pakeisti jį importuotu?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Pakeisti",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Palikti egzistuojantį",
@@ -11341,14 +11441,14 @@
           }
         },
         "lv": {
-          "file": "998ba4ea842b",
+          "file": "1916cb3c8920",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -11547,6 +11647,11 @@
               "t": "Piemēram, ”{name}” Jau pastāv. Aizvietot to ar importēto?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Aizvietot",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Saglabāt esošo",
@@ -11901,14 +12006,14 @@
           }
         },
         "no": {
-          "file": "e8bd050613b3",
+          "file": "f34259633e12",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -12107,6 +12212,11 @@
               "t": "Et eksempel som heter \\\"{name}\\\" allerede eksisterer. Er det den importerte?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Bytt ut",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Hold eksisterende",
@@ -12461,14 +12571,14 @@
           }
         },
         "nl": {
-          "file": "ef81110380ea",
+          "file": "1b68c73d1b8d",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -12667,6 +12777,11 @@
               "t": "Een instantie genaamd:{name}Er bestaat al iets. Vervangen door de geïmporteerde?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Vervang",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Bestaande houden",
@@ -13023,12 +13138,12 @@
         "pl": {
           "file": "66b490b91626",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -13227,6 +13342,11 @@
               "t": "Przykład o nazwie \"{name}\"już istnieje. Zastąpić importowanym?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Zastąp",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Utrzymywanie obecności",
@@ -13583,12 +13703,12 @@
         "pt-br": {
           "file": "71d77164d5f9",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -13787,6 +13907,11 @@
               "t": "Uma instância chamada \"{name}Já existe. Substituir pelo importado?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Substituir",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Mantenha-se existente.",
@@ -14143,12 +14268,12 @@
         "pt-pt": {
           "file": "9707c0be85f6",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -14347,6 +14472,11 @@
               "t": "Uma instância chamada “{name}” já existe. Substituir pelo importado?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Substituir",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Manter existente",
@@ -14701,14 +14831,14 @@
           }
         },
         "ro": {
-          "file": "4393ce15cfc3",
+          "file": "3618fa2fd27a",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -14907,6 +15037,11 @@
               "t": "O instanţă numită{name}Există deja. O înlocuieşti cu cea importată?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Înlocuiește",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Păstrați existente",
@@ -15263,12 +15398,12 @@
         "ru": {
           "file": "8aee14655e72",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -15467,6 +15602,11 @@
               "t": "Пример с названием \"{name}\"уже существует. Заменить на импортную?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Заменить",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Сохраните существующий",
@@ -15821,14 +15961,14 @@
           }
         },
         "sk": {
-          "file": "ff3dfe2adee0",
+          "file": "b8e41a68d921",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 19,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -16027,6 +16167,11 @@
               "t": "Inštancia s názvom{name}Už existuje. Nahradiť ho importovaným?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Nahradiť",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Zachovať existujúce",
@@ -16381,14 +16526,14 @@
           }
         },
         "sl": {
-          "file": "833128ac61e5",
+          "file": "a8a02faadf12",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -16587,6 +16732,11 @@
               "t": "Primer z imenom »{name}« že obstaja. Zamenjaš z uvoženim?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Nadomesti",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Obdrži obstoječo",
@@ -16943,12 +17093,12 @@
         "sr": {
           "file": "d4ef34ffd322",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 108,
+            "machine": 109,
             "stale": 0,
             "missing": 2
           },
@@ -17147,6 +17297,11 @@
               "t": "Instanca pod nazivom{name}“ već postoji. Da je zamenimo uvoznim?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Zameni",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Zadržite postojeæe",
@@ -17498,12 +17653,12 @@
         "sv": {
           "file": "6d33ee2f6332",
           "counts": {
-            "esri": 21,
+            "esri": 20,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -17702,6 +17857,11 @@
               "t": "Ett exempel som heter \"{name}”Det finns redan. Ersätt den med den importerade?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Ersätt",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Håll befintliga",
@@ -18058,12 +18218,12 @@
         "th": {
           "file": "76e2272e4db5",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -18262,6 +18422,11 @@
               "t": "ตัว อย่าง หนึ่ง ที่ มี ชื่อ ว่า “พระ ยะ โฮ วา...{name}” มี อยู่ แล้ว. แทนที่ด้วยหนึ่งนําเข้า?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "แทนที่",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "คงเดิม",
@@ -18616,14 +18781,14 @@
           }
         },
         "tr": {
-          "file": "1efa520d594e",
+          "file": "46b0bba1e389",
           "counts": {
-            "esri": 22,
-            "esri-check": 0,
+            "esri": 20,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -18822,6 +18987,11 @@
               "t": "Bir örnek \"{name}\" zaten var. Bunu ithal edilenle değiştirin mi?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Değişimi Değiştirin",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Mevcut tutmak",
@@ -19178,12 +19348,12 @@
         "zh-cn": {
           "file": "497bd606d078",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -19382,6 +19552,11 @@
               "t": "称为“......{name}”已经存在。 换成进口的?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "替换",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "保持现有",
@@ -19736,14 +19911,14 @@
           }
         },
         "uk": {
-          "file": "f729f3130acc",
+          "file": "d5239e1c9d74",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -19942,6 +20117,11 @@
               "t": "Анотація:{name}” вже існує. Замініть його імпортним?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Зареєструватися",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Зареєструватися",
@@ -20298,12 +20478,12 @@
         "vi": {
           "file": "8929433289cf",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -20502,6 +20682,11 @@
               "t": "Một trường hợp tên là “{name}Đã có rồi ”. Thay thế nó bằng cái nhập khẩu?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "Thay thế",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "Giữ tồn tại",
@@ -20858,12 +21043,12 @@
         "zh-hk": {
           "file": "5d017cc3d10e",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -21062,6 +21247,11 @@
               "t": "被命名为“{name}”已存在。 用匯入的取代它嗎?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "取代",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "保持存在",
@@ -21418,12 +21608,12 @@
         "zh-tw": {
           "file": "5d017cc3d10e",
           "counts": {
-            "esri": 22,
+            "esri": 21,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 109,
+            "machine": 110,
             "stale": 0,
             "missing": 1
           },
@@ -21622,6 +21812,11 @@
               "t": "被命名为“{name}”已存在。 用匯入的取代它嗎?",
               "src": "machine",
               "h": "4be4d8a237f7"
+            },
+            "replace": {
+              "t": "取代",
+              "src": "machine",
+              "h": "a7cf7b25a703"
             },
             "keepExisting": {
               "t": "保持存在",
@@ -22302,10 +22497,10 @@
           }
         },
         "cs": {
-          "file": "494fe3231d24",
+          "file": "e30757c6af2c",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -22452,14 +22647,14 @@
           }
         },
         "de": {
-          "file": "64d1151a2f38",
+          "file": "fc3c1b41daef",
           "counts": {
-            "esri": 4,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 13,
+            "machine": 12,
             "stale": 0,
             "missing": 0
           },
@@ -22523,11 +22718,6 @@
               "t": "Geben Sie den genauen Namen einer gespeicherten Instanz ein oder lassen Sie leer.",
               "src": "machine",
               "h": "62d6967690ea"
-            },
-            "showHelpGuide": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },
@@ -22909,8 +23099,8 @@
         "he": {
           "file": "d84224d02c78",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -23059,8 +23249,8 @@
         "hu": {
           "file": "3b4e1cdd2511",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -23134,8 +23324,8 @@
         "id": {
           "file": "0d64365af68b",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -23209,8 +23399,8 @@
         "it": {
           "file": "fd544e4359dc",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -23507,10 +23697,10 @@
           }
         },
         "lv": {
-          "file": "3494d22149ab",
+          "file": "8aaa75491367",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -23959,8 +24149,8 @@
         "ro": {
           "file": "7f12f8aa6cc1",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -24109,8 +24299,8 @@
         "sk": {
           "file": "4ccaeaa616a0",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -24257,10 +24447,10 @@
           }
         },
         "sr": {
-          "file": "70794e240d10",
+          "file": "d856c211f091",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -24334,8 +24524,8 @@
         "sv": {
           "file": "e8c0cf85e88d",
           "counts": {
-            "esri": 6,
-            "esri-check": 0,
+            "esri": 5,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -24409,8 +24599,8 @@
         "th": {
           "file": "98fd46c77c93",
           "counts": {
-            "esri": 5,
-            "esri-check": 1,
+            "esri": 6,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -24482,14 +24672,14 @@
           }
         },
         "tr": {
-          "file": "3a006a336fc0",
+          "file": "41f9c16bc999",
           "counts": {
-            "esri": 5,
+            "esri": 6,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 13,
+            "machine": 12,
             "stale": 0,
             "missing": 0
           },
@@ -24553,11 +24743,6 @@
               "t": "Kurtarılan bir örneğin tam adını yazın veya boş bırakın.",
               "src": "machine",
               "h": "62d6967690ea"
-            },
-            "showHelpGuide": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
             }
           }
         },

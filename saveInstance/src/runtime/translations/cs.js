@@ -20,7 +20,7 @@ System.register([], function (e) {
         sortOldest: "Nejstarší",
         noMatches: "Žádné případy se neshodují \"{query}. \"",
         tableCaption: "Uložené případy map a akce pro každého.",
-        colName: "Název",
+        colName: "Jméno",
         colSaved: "Uloženo",
         colActions: "Akce",
         showLegend: "Zobrazit, co každá akce dělá",

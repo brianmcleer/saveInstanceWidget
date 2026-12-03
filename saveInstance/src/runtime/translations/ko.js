@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "이미 존재",
         replaceConfirm: "\"라는 인스턴스{name}” 이미 존재합니다. 수입한 것으로 그것을 대체하십시오?",
-        replace: "바꾸기",
+        replace: "기타 제품",
         keepExisting: "자주 묻는 질문",
         cancel: "취소",
         confirm: "확인",

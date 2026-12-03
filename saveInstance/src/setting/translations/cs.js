@@ -17,7 +17,7 @@ System.register([], function (e) {
         maxInstancesHint: "Nastavit na 0 bez omezení.",
         defaultInstance: "Načíst tuto instanci při spuštění",
         defaultInstanceHint: "Napište přesný název uloženého instance, nebo nechte prázdné.",
-        defaultInstanceNone: "Žádný",
+        defaultInstanceNone: "Žádné",
         help: "Nápověda",
         showHelpGuide: "Zobrazit nápovědu",
         showTheQuestionMarkButtonThat: "Zobrazit tlačítko question- mark, které otevře nápovědu widget"

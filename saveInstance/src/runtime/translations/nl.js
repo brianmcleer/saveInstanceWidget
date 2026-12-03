@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Instance bestaat al",
         replaceConfirm: "Een instantie genaamd:{name}Er bestaat al iets. Vervangen door de geïmporteerde?",
-        replace: "Vervangen",
+        replace: "Vervang",
         keepExisting: "Bestaande houden",
         cancel: "Annuleren",
         confirm: "Bevestigen",

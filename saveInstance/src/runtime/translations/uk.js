@@ -50,7 +50,7 @@ System.register([], function (e) {
         imported: "Imported {count, plural, one {# instance} other {# instances}}.",
         replaceTitle: "Вступ вже існує",
         replaceConfirm: "Анотація:{name}” вже існує. Замініть його імпортним?",
-        replace: "Замінити",
+        replace: "Зареєструватися",
         keepExisting: "Зареєструватися",
         cancel: "Скасувати",
         confirm: "Підтвердити",
