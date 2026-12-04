@@ -2,6 +2,15 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 2.1.5 (2026-12-04)
+
+- Esri check (Maps SDK for JavaScript 5.2, Experience Builder 1.22). Loading a saved view now follows Esri's guidance on cancelling map navigation: `goTo` gets an `AbortSignal`, a second load cancels the first, and closing the widget cancels whatever is still moving the map. A cancelled or interrupted `goTo` (`AbortError`, `view:goto-interrupted`) no longer shows "could not be fully loaded" or sends an error to telemetry, and the cancelled load no longer clears the newer load's spinner.
+- Reduced motion: when the person has reduced motion turned on, `goTo` runs with `animate: false`. The SDK already reduces this in 2D maps; this covers 3D scenes too.
+- No more hard-coded English where the person reads it: the Download all file name, the import prompt that lists several existing names (now joined the way the app's language joins a list, with a new `replaceConfirmMany` string), and the action reference rows (five new `legend*` strings instead of "Load “…” onto the map"). The 8 new strings fall back to English in the other locales until the translation kit is run.
+- New `src/runtime/navigation.ts` and `src/runtime/list-names.ts` (pure helpers), `tests/navigation.cjs` (8 checks) and `tests/strings.cjs` (4 checks, including that every key `widget.tsx` asks for exists). Run with `node tests/navigation.cjs` and `node tests/strings.cjs`.
+- New `docs/esri-guidance.md`: Esri's guidance point by point, what the widget does, and how it was checked.
+- `package-lock.json` version brought in line with `manifest.json` and `package.json` (it still said 2.0.0).
+
 ## 2.1.4 (2026-09-18)
 
 - Settings: a **Show help guide** option. Turn it off and the question-mark button and the first-run hint both disappear; the guide itself is untouched. Undefined means on, so apps configured before this release keep their help button.

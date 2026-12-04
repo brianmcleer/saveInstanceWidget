@@ -42,6 +42,8 @@ import defaultMessages from './translations/default'
 import { beacon } from '../shared/beacon'
 import type { BeaconHandle } from '../shared/beacon'
 import { __locale, __setIntl } from './i18n-t'
+import { createLoadTracker, goToOptions, isCancelledNavigation, prefersReducedMotion } from './navigation'
+import { listNames } from './list-names'
 
 /**
  * Save Instance, rebuilt for accessibility (WCAG 2.1 AA) and a wider set of
@@ -179,6 +181,10 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
 
   const statusTimer = React.useRef<number | null>(null)
   const defaultLoadedRef = React.useRef(false)
+  // One saved view loads at a time: a new load cancels the old one, and closing the widget
+  // cancels whatever is still moving the map.
+  const loadTracker = React.useRef(createLoadTracker()).current
+  React.useEffect(() => () => { loadTracker.cancelAll() }, [loadTracker])
   const fileInputRef = React.useRef<HTMLInputElement>(null)
   const nameInputId = React.useRef(`si-name-${props.id}`).current
   const searchInputId = React.useRef(`si-search-${props.id}`).current
@@ -436,6 +442,7 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
   const loadInstance = async (instance: any): Promise<void> => {
     beaconRef.current?.action('load')
     if (!jimuMapView) { announce('error', translate('errNoMap')); return }
+    const load = loadTracker.start()
     setLoadingName(instance.name)
     const view = jimuMapView.view
     let hadIssue = false
@@ -461,22 +468,28 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
         })
       }
       if (config.captureViewpoint) {
+        const options = goToOptions(load.signal, prefersReducedMotion())
         if (instance.viewpoint) {
-          await view.goTo(Viewpoint.fromJSON(instance.viewpoint))
+          await view.goTo(Viewpoint.fromJSON(instance.viewpoint), options)
         } else if (instance.extent) {
-          await view.goTo(Extent.fromJSON(instance.extent))
+          await view.goTo(Extent.fromJSON(instance.extent), options)
         }
       }
     } catch (e: any) {
-      beaconRef.current?.error(e, 'load')
-      // goTo rejects when interrupted by another navigation, that is benign
-      if (e?.name !== 'AbortError') {
+      // A cancelled or interrupted goTo is not a failure (Esri: AbortError, view:goto-interrupted).
+      if (!isCancelledNavigation(e)) {
         hadIssue = true
+        beaconRef.current?.error(e, 'load')
         console.error('SaveInstance: error loading instance.', e)
       }
     } finally {
-      setLoadingName(null)
+      // A newer load owns the spinner now; leave it alone.
+      if (loadTracker.isCurrent(load)) setLoadingName(null)
+      loadTracker.finish(load)
     }
+
+    // Replaced by a newer load, or the widget closed: say nothing about this one.
+    if (load.signal.aborted) return
 
     announce(hadIssue ? 'warning' : 'success',
       translate(hadIssue ? 'errLoadFailed' : 'loaded', { name: instance.name }))
@@ -589,7 +602,7 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
     const encoded = toBase64(JSON.stringify(toDownload))
     const now = new Date()
     const stamp = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`
-    const filename = `${all ? 'all-instances' : name}-${stamp}.txt`
+    const filename = `${all ? translate('downloadAllFileName') : name}-${stamp}.txt`
     const blob = new Blob([encoded], { type: 'text/plain' })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
@@ -883,11 +896,11 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
                 </tr>
               </thead>
               <tbody>
-                <tr><td><CalciteIcon icon='overwrite-features' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('loadAction', { name: '…' })}</td></tr>
-                <tr><td><CalciteIcon icon='edit-attributes' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('renameAction', { name: '…' })}</td></tr>
-                <tr><td><CalciteIcon icon='download' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('downloadAction', { name: '…' })}</td></tr>
-                <tr><td><CalciteIcon icon='x-circle' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('clearGraphicsAction', { name: '…' })}</td></tr>
-                <tr><td><CalciteIcon icon='trash' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('deleteAction', { name: '…' })}</td></tr>
+                <tr><td><CalciteIcon icon='overwrite-features' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('legendLoad')}</td></tr>
+                <tr><td><CalciteIcon icon='edit-attributes' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('legendRename')}</td></tr>
+                <tr><td><CalciteIcon icon='download' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('legendDownload')}</td></tr>
+                <tr><td><CalciteIcon icon='x-circle' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('legendClearGraphics')}</td></tr>
+                <tr><td><CalciteIcon icon='trash' scale='s' aria-hidden='true' /></td><td css={css`text-align:left;`}>{translate('legendDelete')}</td></tr>
               </tbody>
             </table>
           )}
@@ -963,7 +976,9 @@ const Widget = (props: AllWidgetProps<IMConfig>): React.ReactElement => {
         {modal?.kind === 'replace' && (
           <React.Fragment>
             <ModalHeader id='si-replace-title' toggle={() => { setModal(null) }}>{translate('replaceTitle')}</ModalHeader>
-            <ModalBody>{translate('replaceConfirm', { name: modal.dupes.join('”, “') })}</ModalBody>
+            <ModalBody>{modal.dupes.length === 1
+              ? translate('replaceConfirm', { name: modal.dupes[0] })
+              : translate('replaceConfirmMany', { names: listNames(modal.dupes, __locale()) })}</ModalBody>
             <ModalFooter>
               <Button type='tertiary' onClick={() => { applyImport(modal.incoming, false) }}>{translate('keepExisting')}</Button>
               <Button type='primary' onClick={() => { applyImport(modal.incoming, true) }}>{translate('replace')}</Button>

@@ -29,6 +29,11 @@ export default {
   legendHeading: 'Action reference',
   legendIcon: 'Icon',
   legendAction: 'Action',
+  legendLoad: 'Load onto the map',
+  legendRename: 'Rename',
+  legendDownload: 'Download',
+  legendClearGraphics: 'Clear graphics from the map',
+  legendDelete: 'Delete',
   closeLegend: 'Close action reference',
 
   // Row actions (used as accessible names)
@@ -56,12 +61,14 @@ export default {
   // Upload / download footer
   uploadInstances: 'Upload instances',
   downloadInstances: 'Download all',
+  downloadAllFileName: 'all-instances',
   uploadHint: 'Import instances from a .txt file you have downloaded.',
   imported: 'Imported {count, plural, one {# instance} other {# instances}}.',
 
   // Replace-on-import modal
   replaceTitle: 'Instance already exists',
   replaceConfirm: 'An instance named “{name}” already exists. Replace it with the imported one?',
+  replaceConfirmMany: 'These instances already exist: {names}. Replace them with the imported ones?',
   replace: 'Replace',
   keepExisting: 'Keep existing',
 
