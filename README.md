@@ -31,7 +31,7 @@ for the full list and `LICENSE` for terms.
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19 or 1.20 (React 19).
+- ArcGIS Experience Builder Developer Edition 1.19 through 1.22 (React 19).
 - EB 1.18 and earlier (React 18) are not supported.
 
 ## Install
@@ -42,10 +42,10 @@ for the full list and `LICENSE` for terms.
    Do not nest it a second level deep (for example
    `widgets/saveInstance/saveInstance/`). Nesting is the most common reason a
    widget does not register.
-2. From the `client` folder, run `npm install`. Experience Builder installs this
+2. From the `client` folder, run `pnpm install` (Experience Builder 1.21 and later) or `npm install` (1.20 and earlier). Experience Builder installs this
    widget's dependencies automatically from its `package.json`, so there are no
    per-dependency commands to run.
-3. Restart the EB client (`npm start`), then add the widget in the builder and
+3. Restart the EB client (`pnpm start`, or `npm start` on 1.20 and earlier), then add the widget in the builder and
    select a map in the widget settings.
 
 ### The release zip and the editor shims
